@@ -1,0 +1,531 @@
+[
+  {
+    "id": "AC",
+    "name": "Lucas Administrative Center",
+    "exitEntryPoints": [
+      { "latitude": 39.02985536468085, "longitude": -84.46347897552103 }
+    ],
+    "services": [
+      "Lucas Administrative Center",
+      "Admissions",
+      "Student Account Services",
+      "Registrar",
+      "Financial Assistance",
+      "Human Resources",
+      "One Stop"
+    ]
+  },
+  {
+    "id": "BC",
+    "name": "Business Academic Center",
+    "exitEntryPoints": [
+      { "latitude": 39.03056887974656, "longitude": -84.46176407074769 },
+      { "latitude": 39.03133388232952, "longitude": -84.4619410460331 },
+      { "latitude": 39.031003768536934, "longitude": -84.4612782841615 }
+    ],
+    "services": [
+      "Business Academic Center",
+      "College of Business",
+      "Center for Innovation & Entrepreneurship",
+      "Business Student Advising Center"
+    ]
+  },
+  {
+    "id": "CH",
+    "name": "Callahan Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.0281193976987, "longitude": -84.45304182274236 }
+    ],
+    "services": [
+      "Callahan Hall",
+      "Housing",
+      "Dorm",
+      "Residential Dining Facility",
+      "Snooker"
+    ]
+  },
+
+  {
+    "id": "CW",
+    "name": "Commonwealth Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.03587421776852, "longitude": -84.46720092779545 }
+    ],
+    "services": ["Commonwealth Hall", "Housing", "Dorm"]
+  },
+  {
+    "id": "FA",
+    "name": "Fine Arts Center",
+    "exitEntryPoints": [
+      { "latitude": 39.03119351588668, "longitude": -84.4641270477485 }
+    ],
+    "services": [
+      "Music",
+      "Dance",
+      "Theatre",
+      "Fine Arts Center",
+      "College of Arts",
+      "College of Theatre",
+      "Practice Rooms",
+      "Faculty Studio",
+      "Robert & Rosemary Stauss Theatre",
+      "Corbett Theatre",
+      "Greaves Concert Hall",
+      "NKU Galleries"
+    ]
+  },
+  {
+    "id": "FH",
+    "name": "Founders Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.03183892597167, "longitude": -84.46493599199283 },
+      { "latitude": 39.031418841811764, "longitude": -84.46509711729672 }
+    ],
+
+    "services": [
+      "Founders Hall",
+      "College of Health",
+      "Honors College",
+      "Political Science",
+      "Organizational Leadership",
+      "Integrative Studies",
+      "Center for Teaching & Learning",
+      "Institute for Student Research & Creative Activity."
+    ]
+  },
+  {
+    "id": "GH",
+    "name": "Griffin Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.03071681098179, "longitude": -84.46631397967768 },
+      { "latitude": 39.03053982033301, "longitude": -84.46660421926808 },
+      { "latitude": 39.03129270524682, "longitude": -84.46678047871627 }
+    ],
+    "services": [
+      "Griffin Hall",
+      "College of Informatics",
+      "COI Advising",
+      "HCI Lab",
+      "Human Computer Interaction",
+      "Robotics Club"
+    ]
+  },
+  {
+    "id": "HC",
+    "name": "Albright Health Center",
+    "exitEntryPoints": [
+      { "latitude": 39.02954161055051, "longitude": -84.46589667787676 }
+    ],
+    "services": ["Albright Health Center"]
+  },
+  {
+    "id": "HE",
+    "name": "Health Innovation Center",
+    "exitEntryPoints": [
+      { "latitude": 39.03132478801695, "longitude": -84.46550993917543 },
+      { "latitude": 39.03150499149575, "longitude": -84.46578254145295 }
+    ],
+
+    "services": [
+      "Health Innovation Center",
+      "College of Nursing",
+      "Respiratory Care",
+      "Physical Therapies",
+      "Occupational Therapies"
+    ]
+  },
+  {
+    "id": "HJ",
+    "name": "New Residence Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.0343678070352, "longitude": -84.46443544762501 }
+    ],
+
+    "services": ["New Residence Hall", "Housing", "Dorm"]
+  },
+  {
+    "id": "IM",
+    "name": "Intramural Field Complex",
+    "exitEntryPoints": [
+      { "latitude": 39.03724415366929, "longitude": -84.46645735821716 }
+    ],
+
+    "services": [
+      "Intramural Field Complex",
+      "Intramural Sports",
+      "Sport Clubs",
+      "Open Recreation",
+      "Football Field",
+      "Soccer"
+    ]
+  },
+  {
+    "id": "KG",
+    "name": "Kenton Garage",
+    "exitEntryPoints": [
+      { "latitude": 39.030569204529726, "longitude": -84.46717107768966 },
+      { "latitude": 39.02976842541784, "longitude": -84.46718566745726 }
+    ],
+
+    "services": ["Kenton Garage", "Parking", "Garage"]
+  },
+  {
+    "id": "KY",
+    "name": "Kentucky Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.034888908675484, "longitude": -84.46550215560958 }
+    ],
+
+    "services": ["Kentucky Hall", "Housing", "Dorm", "Snooker", "Pool"]
+  },
+  {
+    "id": "LA",
+    "name": "Landrum Academic Center",
+    "exitEntryPoints": [
+      { "latitude": 39.02984778562146, "longitude": -84.46354423829423 },
+      { "latitude": 39.029458923336875, "longitude": -84.46328055402678 }
+    ],
+
+    "services": [
+      "Landrum Academic Center",
+      "English",
+      "History",
+      "Geography",
+      "Sociology",
+      "Anthropology",
+      "Philosophy",
+      "Kentucky Center for Mathematics",
+      "KCM",
+      "Outtakes Convenience Store",
+      "The Museum of Anthropology"
+    ]
+  },
+  {
+    "id": "MP",
+    "name": "Mathematics Education Psychology Center",
+    "exitEntryPoints": [
+      { "latitude": 39.030040272856105, "longitude": -84.4631787840342 },
+      { "latitude": 39.02997586507348, "longitude": -84.46220257855728 },
+      { "latitude": 39.030457689885424, "longitude": -84.46250274674033 }
+    ],
+
+    "services": [
+      "Mathematics Education Psychology Center",
+      "College of Education & Human Services",
+      "Department of Psychological Science",
+      "Department of Mathematics & Statistics",
+      "Department of World Language & Literature",
+      "Eva G. Farris Auditorium",
+      "The Japanese Language School of Greater Cincinnati",
+      "The Early Childhood Center"
+    ]
+  },
+  {
+    "id": "NC",
+    "name": "Norse Commons",
+    "exitEntryPoints": [
+      { "latitude": 39.03438214756739, "longitude": -84.46564601787391 }
+    ],
+
+    "services": [
+      "Norse Commons",
+      "Food",
+      "Dining",
+      "Desk Assistant",
+      "Washing Machine",
+      "PNC Bank ATM",
+      "Housing Office",
+      "Meals",
+      "Lunch"
+    ]
+  },
+  {
+    "id": "NO",
+    "name": "Norse Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.03459271261679, "longitude": -84.46511638792404 }
+    ],
+
+    "services": ["Norse Hall", "Dorm", "Housing"]
+  },
+  {
+    "id": "NT",
+    "name": "Northern Terrace",
+    "exitEntryPoints": [
+      { "latitude": 39.02840136670091, "longitude": -84.45299438694751 }
+    ],
+
+    "services": ["Northern Terrace", "Housing", "Dorm"]
+  },
+  {
+    "id": "PP",
+    "name": "Central Power Plant",
+    "exitEntryPoints": [
+      { "latitude": 39.031019933278245, "longitude": -84.46118851216964 }
+    ],
+
+    "services": ["Central Power Plant"]
+  },
+  {
+    "id": "SC",
+    "name": "Dorothy W. Herrmann Natural Science Center",
+    "exitEntryPoints": [
+      { "latitude": 39.03233039138381, "longitude": -84.4659312690046 },
+      { "latitude": 39.0323380187137, "longitude": -84.46658193837003 },
+      { "latitude": 39.032081579402714, "longitude": -84.46623905494249 }
+    ],
+
+    "services": [
+      "Dorothy W. Herrmann Natural Science Center",
+      "Science Center",
+      "Physics",
+      "Chemistry",
+      "Labs",
+      "Biology",
+      "Science Building"
+    ]
+  },
+  {
+    "id": "SL",
+    "name": "Steely Library",
+    "exitEntryPoints": [
+      { "latitude": 39.032118781494006, "longitude": -84.46327438656165 },
+      { "latitude": 39.03180192671122, "longitude": -84.4642692464515 }
+    ],
+
+    "services": [
+      "Steely Library",
+      "Library",
+      "Einstein Bros & Bagels",
+      "Study Tables",
+      "Group Study",
+      "Cafe",
+      "Coffee"
+    ]
+  },
+  {
+    "id": "SS",
+    "name": "Soccer Stadium",
+    "exitEntryPoints": [
+      { "latitude": 39.032085040644645, "longitude": -84.45799044508048 }
+    ],
+
+    "services": ["Stadium", "Soccer"]
+  },
+  {
+    "id": "SU",
+    "name": "Votruba Student Union",
+    "exitEntryPoints": [
+      { "latitude": 39.03032057847718, "longitude": -84.46597577209023 },
+      { "latitude": 39.03018791638135, "longitude": -84.46462293144752 },
+      { "latitude": 39.02989677202764, "longitude": -84.46505482010114 }
+    ],
+
+    "services": [
+      "James C. & Rachel M. Votruba Student Union",
+      "Game Room",
+      "Pool",
+      "Footsall Tables",
+      "Ballroom",
+      "Meeting Rooms",
+      "Student Organnizations",
+      "Starbucks",
+      "Food",
+      "Sushi",
+      "Cafe",
+      "Coffee",
+      "Pizza"
+    ]
+  },
+  {
+    "id": "TR",
+    "name": "Truist Arena",
+    "exitEntryPoints": [
+      { "latitude": 39.03148642143222, "longitude": -84.4596119367909 },
+      { "latitude": 39.032570829125476, "longitude": -84.45955234806746 }
+    ],
+
+    "services": [
+      "Truist Arena",
+      "Norse Basketball",
+      "ESPN",
+      "Sports",
+      "Basketball Stadium",
+      "Athletics Administration Office",
+      "David Lee Holt NKU Hall of Fame",
+      "Athletics",
+      "Concerts",
+      "WWE Wrestling",
+      "Arena"
+    ]
+  },
+  {
+    "id": "UC",
+    "name": "University Center",
+    "exitEntryPoints": [
+      { "latitude": 39.029972158854974, "longitude": -84.46401438657392 },
+      { "latitude": 39.03034660440206, "longitude": -84.46404839484248 },
+      { "latitude": 39.03014784012943, "longitude": -84.46343754584551 }
+    ],
+    "services": [
+      "University Center",
+      "First Year Student Success Hub",
+      "FYSSH",
+      "Career Services",
+      "Student Advising",
+      "Student Health Services",
+      "Nurses",
+      "Veteran Resource Station",
+      "Norse Tech Bar",
+      "IT Help Desk",
+      "Tech Support",
+      "Rent Ipads",
+      "MacBooks",
+      "Otto M. Budig Theater",
+      "ISSS",
+      "International Student & Scholar Services",
+      "International",
+      "Study Abroad",
+      "PLUS Tutoring",
+      "Care Closet",
+      "Bookstore",
+      "University Connect & Persist",
+      "UCAP"
+    ]
+  },
+  {
+    "id": "UG",
+    "name": "University Garage",
+    "exitEntryPoints": [
+      { "latitude": 39.029746461488386, "longitude": -84.46162584312899 }
+    ],
+
+    "services": ["University Garage", "Parking", "Garage"]
+  },
+  {
+    "id": "US",
+    "name": "University Suites",
+    "exitEntryPoints": [
+      { "latitude": 39.03659759588521, "longitude": -84.4655957946115 }
+    ],
+
+    "services": ["University Suites", "Housing", "Dorm"]
+  },
+  {
+    "id": "WC",
+    "name": "Welcome Center",
+    "exitEntryPoints": [
+      { "latitude": 39.03270745776088, "longitude": -84.46115613700347 }
+    ],
+
+    "services": ["Welcome Center", "Parking Services"]
+  },
+  {
+    "id": "WG",
+    "name": "Welcome Center Garage",
+    "exitEntryPoints": [
+      { "latitude": 39.03145754245822, "longitude": -84.46047769443224 },
+      { "latitude": 39.03270745776088, "longitude": -84.46115613700347 }
+    ],
+
+    "services": ["Welcome Center Garage", "Parking Services", "Garage"]
+  },
+  {
+    "id": "LK",
+    "name": "NKU Lake Area",
+    "exitEntryPoints": [
+      { "latitude": 39.03129560890139, "longitude": -84.46290878524239 }
+    ],
+
+    "services": ["NKU Lake Area", "Recreation", "Lake", "Chill"]
+  },
+  {
+    "id": "CR",
+    "name": "NKU Campus Recreation Center",
+    "exitEntryPoints": [
+      { "latitude": 39.029556884021716, "longitude": -84.46633616910454 }
+    ],
+
+    "services": [
+      "NKU Campus Recreation Center",
+      "Gym",
+      "Swimming Pool",
+      "Indoor Track",
+      "Bouldering Wall",
+      "Volleyball",
+      "Diving",
+      "Fitness",
+      "Yoga",
+      "Intramural",
+      "Footsall"
+    ]
+  },
+  {
+    "id": "SBF",
+    "name": "Frank Ignatius Grein Softball Field",
+    "exitEntryPoints": [
+      { "latitude": 39.02894452757493, "longitude": -84.46766071754357 }
+    ],
+
+    "services": [
+      "Frank Ignatius Grein Softball Field",
+      "Softball",
+      "Tournaments"
+    ]
+  },
+  {
+    "id": "JTC",
+    "name": "Joyce E. Tennis Complex",
+    "exitEntryPoints": [
+      { "latitude": 39.02923500616842, "longitude": -84.46730243234313 }
+    ],
+    "services": ["Joyce E. Tennis Complex", "Tennis"]
+  },
+  {
+    "id": "CS",
+    "name": "Ceramics & Sculpture Studio",
+    "exitEntryPoints": [
+      { "latitude": 39.03712988767454, "longitude": -84.4652755788195 }
+    ],
+    "services": [
+      "Ceramics & Sculpture Studio",
+      "Designers",
+      "Creative",
+      "Ceramics",
+      "Wooden Studios",
+      "Sculpting Area"
+    ]
+  },
+  {
+    "id": "MB",
+    "name": "Maintenance Building",
+    "exitEntryPoints": [
+      { "latitude": 39.0386182904283, "longitude": -84.46564976402072 }
+    ],
+    "services": ["Maintenance", "Operations"]
+  },
+  {
+    "id": "CH",
+    "name": "Campbell Hall",
+    "exitEntryPoints": [
+      { "latitude": 39.040566814172095, "longitude": -84.46713276906196 }
+    ],
+    "services": ["Campbell Hall", "Kentucky Campus Compact & GC3"]
+  },
+  {
+    "id": "FL",
+    "name": "FUEL NKU",
+    "exitEntryPoints": [
+      { "latitude": 39.029526103954765, "longitude": -84.46545024450863 }
+    ],
+    "services": ["FUEL NKU", "Free Food", "Lunch", "Fuel"]
+  },
+  {
+    "id": "BBC",
+    "name": "Bill Aker Baseball Complex",
+    "exitEntryPoints": [
+      { "latitude": 39.0285498444362, "longitude": -84.46473466902567 }
+    ],
+    "services": ["Bill Aker Baseball Complex", "Friendship Field", "Baseball"]
+  }
+]
